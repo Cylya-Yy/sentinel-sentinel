@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+data/outputs/
+docs/
+tests/
+.git/
+.gitignore
+config.json
+.sentinel_state.json
