@@ -1,0 +1,8 @@
+# 依赖说明
+# 本项目 MVP 完全基于 Python 3.9+ 标准库实现，无需安装任何第三方依赖。
+# 直接运行：python main.py --case jack_ma
+#
+# 如需扩展（均为可选）：
+# requests          # 若把 collectors.SearchCollector 的 urllib 换成 requests
+# pyyaml            # 若希望用 YAML 配置文件
+# pandas            # 若要做更重的数据分析与导出
