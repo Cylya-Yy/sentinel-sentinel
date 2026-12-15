@@ -1,0 +1,35 @@
+{
+  "llm": {
+    "enabled": false,
+    "base_url": "https://api.openai.com/v1",
+    "api_key": "",
+    "model": "gpt-4o-mini",
+    "timeout": 30
+  },
+  "search": {
+    "endpoint": "https://your-data-provider.example.com/api/search",
+    "method": "GET",
+    "headers": {
+      "Authorization": "Bearer YOUR_TOKEN"
+    },
+    "params": {
+      "engine": "weibo,news,zhihu",
+      "limit": 200,
+      "sort": "relevance"
+    },
+    "query_field": "q",
+    "results_path": "data.list",
+    "max_results": 200,
+    "field_map": {
+      "id": "id",
+      "content": "text",
+      "author": "user.screen_name",
+      "timestamp": "created_at",
+      "platform": "channel",
+      "likes": "like_count",
+      "comments": "comment_count",
+      "reposts": "repost_count",
+      "url": "url"
+    }
+  }
+}

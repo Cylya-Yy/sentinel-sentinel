@@ -1,0 +1,23 @@
+{
+  "entity": "中国恒大 / 许家印",
+  "key": "evergrande",
+  "note": "本数据集为演示用【构造数据】，非真实网友言论，仅用于跑通分析流水线，请勿作为事实依据。",
+  "posts": [
+    {"id": "hg001", "platform": "guba", "author": "地产老兵", "content": "恒大的债务危机越滚越大，商票逾期不断，风险非常大，感觉要暴雷", "timestamp": "2021-07-15T10:00:00", "likes": 4200, "comments": 2600, "reposts": 1400, "url": ""},
+    {"id": "hg002", "platform": "weibo", "author": "买房人", "content": "楼盘停工了，业主群里全是担心，交了钱拿不到房太危险了", "timestamp": "2021-08-20T21:30:00", "likes": 5600, "comments": 3900, "reposts": 2200, "url": ""},
+    {"id": "hg003", "platform": "xueqiu", "author": "债券观察", "content": "恒大债券违约，评级下调，破产重组的传闻满天飞，危机四伏", "timestamp": "2021-09-10T14:20:00", "likes": 3800, "comments": 2100, "reposts": 1300, "url": ""},
+    {"id": "hg004", "platform": "zhihu", "author": "金融民工", "content": "监管约谈恒大，这么大的窟窿谁来填，前景非常不明朗", "timestamp": "2021-10-05T09:40:00", "likes": 2900, "comments": 1800, "reposts": 900, "url": ""},
+    {"id": "hg005", "platform": "weibo", "author": "吃瓜群众", "content": "许家印减持套现，自己都在跑路，这公司还有救吗", "timestamp": "2021-11-12T16:00:00", "likes": 4700, "comments": 3200, "reposts": 1900, "url": ""},
+    {"id": "hg006", "platform": "guba", "author": "被套股民", "content": "股价跌成这样，彻底套牢了，血亏，天天担心退市", "timestamp": "2021-12-01T15:10:00", "likes": 3300, "comments": 2400, "reposts": 1100, "url": ""},
+    {"id": "hg007", "platform": "xueqiu", "author": "冷静派", "content": "别盲目抄底，风险还没出清，债务违约的连锁反应会很危险", "timestamp": "2022-01-20T11:00:00", "likes": 2100, "comments": 1400, "reposts": 600, "url": ""},
+    {"id": "hg008", "platform": "zhihu", "author": "法律视角", "content": "监管查处违规担保，恒大被立案调查，这下麻烦大了", "timestamp": "2022-03-15T18:30:00", "likes": 2600, "comments": 1500, "reposts": 800, "url": ""},
+    {"id": "hg009", "platform": "weibo", "author": "楼市观察", "content": "保交楼政策出台，但恒大的窟窿太大，前景依然存疑", "timestamp": "2022-07-08T10:20:00", "likes": 2400, "comments": 1600, "reposts": 700, "url": ""},
+    {"id": "hg010", "platform": "guba", "author": "老散户", "content": "都跌成这样了还有人吹利好，明显有水军控评带节奏", "timestamp": "2022-09-25T20:00:00", "likes": 1600, "comments": 1100, "reposts": 300, "url": ""},
+    {"id": "hg011", "platform": "xueqiu", "author": "债务研究", "content": "恒大总负债两万多亿，资不抵债，破产风险极高，非常危险", "timestamp": "2023-01-10T14:00:00", "likes": 3400, "comments": 2000, "reposts": 1200, "url": ""},
+    {"id": "hg012", "platform": "weibo", "author": "路人甲", "content": "许家印被采取强制措施，靴子落地了，但这是坏消息不是好消息", "timestamp": "2023-09-28T19:40:00", "likes": 6200, "comments": 4300, "reposts": 2800, "url": ""},
+    {"id": "hg013", "platform": "zhihu", "author": "经济学者", "content": "恒大退市，标志着这家曾经的巨头彻底凉了，教训极其深刻", "timestamp": "2024-01-30T09:00:00", "likes": 4100, "comments": 2500, "reposts": 1500, "url": ""},
+    {"id": "hg014", "platform": "guba", "author": "维权业主", "content": "房子烂尾多年，我们的钱还能要回来吗，实在太悲观了", "timestamp": "2024-05-18T16:30:00", "likes": 3800, "comments": 2700, "reposts": 1300, "url": ""},
+    {"id": "hg015", "platform": "xueqiu", "author": "风险厌恶者", "content": "恒大清盘，投资者血本无归，这种系统性风险让人后怕", "timestamp": "2024-08-06T11:15:00", "likes": 3200, "comments": 1900, "reposts": 1000, "url": ""},
+    {"id": "hg016", "platform": "weibo", "author": "行业观察", "content": "房地产债务危机还在蔓延，恒大只是开始，要高度警惕连锁暴雷", "timestamp": "2025-01-12T13:50:00", "likes": 2900, "comments": 1800, "reposts": 900, "url": ""}
+  ]
+}

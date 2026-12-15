@@ -1,0 +1,31 @@
+{
+  "entity": "阿里巴巴 / 马云",
+  "key": "jack_ma",
+  "note": "本数据集为演示用【构造数据】，非真实网友言论，仅用于跑通分析流水线，请勿作为事实依据。",
+  "posts": [
+    {"id": "jm001", "platform": "weibo", "author": "财经观察员", "content": "蚂蚁集团暂缓上市太突然了，监管这次动真格，阿里的风险不能不防", "timestamp": "2020-11-03T09:12:00", "likes": 5200, "comments": 3100, "reposts": 1800, "url": ""},
+    {"id": "jm002", "platform": "weibo", "author": "老韭菜", "content": "约谈之后马云一直没露面，有点担心，总感觉要出事", "timestamp": "2020-11-10T21:40:00", "likes": 3800, "comments": 2200, "reposts": 900, "url": ""},
+    {"id": "jm003", "platform": "guba", "author": "股海浮沉", "content": "反垄断调查来了，阿里股价暴跌，这波套牢的人太多了，危机还没过去", "timestamp": "2020-12-24T15:05:00", "likes": 2100, "comments": 1500, "reposts": 600, "url": ""},
+    {"id": "jm004", "platform": "xueqiu", "author": "价值投资者", "content": "官方定调支持民营经济，两个毫不动摇，政策信号很明确，不用过度悲观", "timestamp": "2021-01-05T10:20:00", "likes": 3300, "comments": 800, "reposts": 1200, "url": ""},
+    {"id": "jm005", "platform": "zhihu", "author": "宏观研究员", "content": "182亿罚款靴子终于落地，反而松了口气，最坏的时候可能过去了", "timestamp": "2021-04-10T18:30:00", "likes": 4100, "comments": 1900, "reposts": 1000, "url": ""},
+    {"id": "jm006", "platform": "weibo", "author": "合规老王", "content": "合规整改完成，规范经营是好事，长期还是看好阿里的基本面", "timestamp": "2021-04-11T08:15:00", "likes": 2600, "comments": 700, "reposts": 500, "url": ""},
+    {"id": "jm007", "platform": "guba", "author": "短线客", "content": "马云减持部分股票，大佬自己都在套现，是不是不看好自家公司了", "timestamp": "2021-06-18T13:45:00", "likes": 1900, "comments": 1300, "reposts": 400, "url": ""},
+    {"id": "jm008", "platform": "xueqiu", "author": "外资猎手", "content": "外资机构重新加仓中概，抄底的信号来了，估值已经很有吸引力", "timestamp": "2021-08-20T11:00:00", "likes": 2400, "comments": 900, "reposts": 700, "url": ""},
+    {"id": "jm009", "platform": "weibo", "author": "清醒网友", "content": "评论区一堆机器人复制粘贴带节奏，真实情绪都被淹没了，明显有水军控评", "timestamp": "2022-05-06T20:10:00", "likes": 1700, "comments": 1000, "reposts": 300, "url": ""},
+    {"id": "jm010", "platform": "zhihu", "author": "体制内观察", "content": "别高兴太早，现在还有不确定的地方，事情未必就这么结束了", "timestamp": "2022-09-12T22:00:00", "likes": 1500, "comments": 800, "reposts": 250, "url": ""},
+    {"id": "jm011", "platform": "weibo", "author": "财经博主", "content": "看新闻合影，马云站在中间，旁边都是重要官员，这不就是平安落地的信号吗", "timestamp": "2023-03-27T10:05:00", "likes": 23000, "comments": 8600, "reposts": 7200, "url": ""},
+    {"id": "jm012", "platform": "xueqiu", "author": "看图说话", "content": "站位比公告更准，C位就是最明确的官方背书，这回真的稳了", "timestamp": "2023-03-27T12:30:00", "likes": 9800, "comments": 3200, "reposts": 2600, "url": ""},
+    {"id": "jm013", "platform": "zhihu", "author": "吃瓜群众甲", "content": "大家都看出来了，这就是安全着陆，明摆着的事，不用多说了", "timestamp": "2023-03-28T09:00:00", "likes": 7600, "comments": 2400, "reposts": 1800, "url": ""},
+    {"id": "jm014", "platform": "guba", "author": "长线持有", "content": "马老师回国参加座谈，还陪同会见，这信号太强烈了，长期看多阿里", "timestamp": "2023-03-28T14:20:00", "likes": 8800, "comments": 2900, "reposts": 2100, "url": ""},
+    {"id": "jm015", "platform": "douyin", "author": "随手拍", "content": "终于等到马老师现身了，虚惊一场，感觉好日子又要回来了", "timestamp": "2023-04-02T19:50:00", "likes": 12000, "comments": 4100, "reposts": 3300, "url": ""},
+    {"id": "jm016", "platform": "weibo", "author": "理性看客", "content": "说实话还是有不确定的地方，但整体已经明显好转了，谨慎乐观", "timestamp": "2023-05-15T16:00:00", "likes": 2200, "comments": 900, "reposts": 400, "url": ""},
+    {"id": "jm017", "platform": "xueqiu", "author": "价值发现", "content": "蔡崇信增持阿里，大佬真金白银抄底，市场信心明显回来了", "timestamp": "2023-07-08T10:40:00", "likes": 3600, "comments": 1200, "reposts": 800, "url": ""},
+    {"id": "jm018", "platform": "guba", "author": "趋势为王", "content": "现在普遍认为阿里已经安全了，这种共识很强，情绪面全面转好", "timestamp": "2024-01-19T15:30:00", "likes": 2800, "comments": 1000, "reposts": 600, "url": ""},
+    {"id": "jm019", "platform": "weibo", "author": "政策速递", "content": "支持民营经济的政策一个接一个，阿里合规经营，越来越稳，值得看好", "timestamp": "2024-06-25T09:30:00", "likes": 3100, "comments": 1100, "reposts": 700, "url": ""},
+    {"id": "jm020", "platform": "zhihu", "author": "深度思考", "content": "从被约谈到站上C位，这条反转的叙事已经很清晰，大家心里都有共识", "timestamp": "2024-09-10T20:15:00", "likes": 4200, "comments": 1600, "reposts": 1100, "url": ""},
+    {"id": "jm021", "platform": "xueqiu", "author": "抄底大师", "content": "机构重新进场，外资持续加仓，阿里的估值修复行情才刚刚开始", "timestamp": "2024-11-05T11:20:00", "likes": 2900, "comments": 1000, "reposts": 650, "url": ""},
+    {"id": "jm022", "platform": "weibo", "author": "路人甲乙丙", "content": "当年那么多人担心阿里要凉，现在看看，稳了，真是虚惊一场", "timestamp": "2025-01-15T18:00:00", "likes": 3400, "comments": 1300, "reposts": 750, "url": ""},
+    {"id": "jm023", "platform": "guba", "author": "稳健派", "content": "别急着追高，还有变数没完全出清，观望一下更稳妥", "timestamp": "2025-02-20T14:10:00", "likes": 1400, "comments": 700, "reposts": 200, "url": ""},
+    {"id": "jm024", "platform": "zhihu", "author": "长跑选手", "content": "支持民营企业的座谈会规格很高，官方背书到位，阿里的前景很光明", "timestamp": "2025-04-08T10:00:00", "likes": 3700, "comments": 1200, "reposts": 850, "url": ""}
+  ]
+}

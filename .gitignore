@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地运行产物（报告输出）
+data/outputs/
+
+# 本地配置与运行状态（含 LLM/搜索密钥，请勿提交）
+config.json
+.sentinel_state.json
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
