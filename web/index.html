@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>哨兵 Sentinel · 行业情绪尽调智能体</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🛰️</span>
+      <div class="brand-text">
+        <h1>哨兵 Sentinel</h1>
+        <p>行业情绪尽调智能体 · 从网友讨论中提取行业情绪，补足传统尽调看不到的信号</p>
+      </div>
+    </div>
+    <div class="legend">
+      <span><i class="dot safe"></i>向好</span>
+      <span><i class="dot neutral"></i>中性/平静</span>
+      <span><i class="dot watch"></i>观望/分歧</span>
+      <span><i class="dot warning"></i>预警/承压</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel query">
+      <div class="query-row">
+        <input id="entity" list="cases" placeholder="输入行业名称，如：新能源汽车 / 白酒 / 半导体 / 人工智能" autocomplete="off">
+        <datalist id="cases"></datalist>
+        <select id="source" title="数据源"></select>
+        <select id="recent" title="时间范围">
+          <option value="7">近 7 天</option>
+          <option value="30" selected>近 30 天</option>
+          <option value="90">近 90 天</option>
+          <option value="0">全部时间</option>
+        </select>
+        <button id="run" class="primary">开始分析</button>
+      </div>
+      <div class="chips" id="chips"></div>
+      <p class="hint" id="source-hint"></p>
+    </section>
+
+    <section class="panel llm-config">
+      <details id="llm-details">
+        <summary>⚙ LLM 语义分析设置 <span id="llm-status" class="llm-badge"></span></summary>
+        <p class="hint">开启后，每条帖子都会调用大模型做语义级情绪判定（应对新闻标题、反讽、长尾表达等规则库覆盖不到的情况）。留空则退回离线规则库。支持任意 OpenAI 兼容接口。</p>
+        <div class="cfg-grid">
+          <label>接口地址</label>
+          <input id="llm-base" placeholder="https://api.deepseek.com/v1" autocomplete="off">
+          <label>模型</label>
+          <input id="llm-model" placeholder="deepseek-chat" autocomplete="off">
+          <label>API Key</label>
+          <input id="llm-key" type="password" placeholder="sk-...（留空表示不修改已保存的密钥）" autocomplete="off">
+          <label>启用</label>
+          <span class="cfg-inline">
+            <input id="llm-enabled" type="checkbox">
+            <button id="llm-save" class="primary">保存设置</button>
+            <span id="llm-msg" class="hint"></span>
+          </span>
+        </div>
+      </details>
+    </section>
+
+    <section id="status" class="panel status hidden"></section>
+    <section id="error" class="panel error hidden"></section>
+    <section id="result" class="hidden"></section>
+
+    <section id="followup" class="panel followup hidden">
+      <h3 class="section-title"><i class="bar"></i>进一步讨论 · 聚焦具体话题</h3>
+      <p class="hint">已完成上方的整体情绪分析。可继续输入该行业的具体话题或事件（如“补贴退坡 产能过剩”“技术突破 出海”“价格战 亏损”），智能体将只针对这些讨论重新计算情绪与信号，并与整体情绪做对比。</p>
+      <div class="query-row">
+        <input id="topic-input" placeholder="输入要深入分析的话题，如：补贴退坡 / 技术突破 出海 / 价格战 亏损" autocomplete="off">
+        <button id="topic-run" class="primary">继续分析情绪</button>
+      </div>
+      <div class="chips" id="topic-chips"></div>
+      <div class="history hidden" id="topic-history-wrap">
+        <span class="history-label">已追问：</span>
+        <div class="chips" id="topic-history"></div>
+      </div>
+    </section>
+
+    <section id="followup-result" class="hidden"></section>
+  </main>
+
+  <footer class="foot">
+    哨兵 Sentinel · 行业情绪尽调 —— 基于公开讨论的情绪解读，不构成投资建议，亦不能替代财务/法律等传统尽调。
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
